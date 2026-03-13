@@ -1,68 +1,47 @@
-#!/usr/bin/env python3 
 """
-Evaluate a RAG QA model.  
+evaluation entry point called by run.sh.
 
-Usage:     
-    python evaluate_rag_model.py data/questions.txt data/answers.txt
-    
-Assumptions:
-- from rag import RAGModel works.
-- model.predict(List[str]) -> List[str]
-- Input file: one question per line.
-- Output file: one answer per line (aligned).
+usage:
+    python3 evaluate_rag_model.py <questions_txt> <predictions_out>
 """
 import argparse
 import time
 from pathlib import Path
-from typing import List
+
 from rag import RAGModel
 
-def read_questions(path: Path) -> List[str]:
-    if not path.exists():
-        raise FileNotFoundError(f"Questions file not found: {path}")
-    with path.open("r", encoding="utf-8") as f:
-        return [line.strip() for line in f if line.strip()]
-
-def write_answers(path: Path, answers: List[str]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as f:
-        for ans in answers:
-            ans = (ans or "").replace("\n", " ").strip()
-            f.write(ans + "\n")
 
 def main():
-    parser = argparse.ArgumentParser(description="Evaluate RAG QA model.")
-    parser.add_argument("input_path", type=str, help="Path to questions.txt")
-    parser.add_argument("output_path", type=str, help="Path to save answers.txt")
+    parser = argparse.ArgumentParser()
+    parser.add_argument('input_path', help='path to questions txt (one per line)')
+    parser.add_argument('output_path', help='path to write predictions txt')
     args = parser.parse_args()
-    
+
     input_path = Path(args.input_path)
     output_path = Path(args.output_path)
 
-    # Step 1: Load QA model
-    model = RAGModel()
-    
-    # Step 2: Load questions
-    questions = read_questions(input_path)
-    
-    # Step 3: Get predictions (timed)
-    start_time = time.perf_counter()
-    answers = model.predict(questions)
-    end_time = time.perf_counter()
+    with input_path.open(encoding='utf-8') as f:
+        questions = [line.strip() for line in f if line.strip()]
 
-    predict_time = end_time - start_time
-    print(f"Step 3 (model prediction) took {predict_time:.4f} seconds.")
+    model = RAGModel()
+
+    start = time.perf_counter()
+    answers = model.predict(questions)
+    elapsed = time.perf_counter() - start
+    print(f'predicted {len(answers)} answers in {elapsed:.1f}s ({elapsed/max(len(answers),1):.2f}s/q)')
 
     if len(answers) != len(questions):
         raise RuntimeError(
-            f"Number of answers ({len(answers)}) "
-            f"does not match number of questions ({len(questions)})."
+            f'answer count {len(answers)} != question count {len(questions)}'
         )
-    
-    # Step 4: Save predictions
-    write_answers(output_path, answers)
-    
-    print(f"Saved {len(answers)} answers to {output_path}")
-    
-if __name__ == "__main__":
-    main() 
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open('w', encoding='utf-8') as f:
+        for ans in answers:
+            f.write((ans or '').replace('\n', ' ').strip() + '\n')
+
+    print(f'saved to {output_path}')
+
+
+if __name__ == '__main__':
+    main()
