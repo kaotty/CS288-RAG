@@ -1,0 +1,127 @@
+CS 161
+Gina Garcia Floriberto Garcia Grayson Johnston Carol Marshall
+Syed Tahmid Mahbub
+Joseph T. Gier
+2/18/26
+KU Leuven, Belgium
+Stanford University
+6 semester units
+4
+Scheme
+Department of Electrical Engineering and Computer Sciences
+CS 285
+Electrical Engineering and Computer Science and the Department of Statistics
+unknown
+unknown
+Belgium
+unknown
+CS 152
+developing AI systems that are provably beneficial to humans
+CS 70
+CS261
+Stewart Russell
+170
+122
+CS 186
+CS 284M
+CS164
+course number for the computer vision course at UC Berkeley is CS 280A, CS 180, or COMPSCI 180.
+For the EECS PhD program at UC Berkeley, the minimum grade required to pass a technical course toward the degree is a "B-" or better. This is specified in the guidelines for both the M.S. and 5th Year M.S. degree requirements, and the same policy would likely apply to the PhD program
+CS 288
+EECS C106A
+Krste Asanović
+CS 188
+130
+CS 250
+context provided does not explicitly state the year Michael Jordan joined UC Berkeley as a faculty member. However, it mentions that he is a Professor Emeritus at the University of California, Berkeley, and was a professor at MIT from 1988 to 1998. Given this information, we can infer
+EE 240A
+Artificial Intelligence Control, Intelligent Systems, and Robotics Signal Processing
+EECS 126
+EE 240A
+Lotfi Zadeh
+course number for the machine learning course at Berkeley is CS 189 / 289A.
+Berkeley EECS Annual Research Symposium
+1921
+CS C176
+CS 260B
+Jelani Nelson
+Ana Claudia Arias
+Jelani Nelson
+30
+20
+grads-cs@berkeley.edu
+grads-ee@berkeley.edu
+40
+6
+71
+5
+23
+45
+#1
+37
+14
+21
+over 70
+5
+unknown
+12%
+3.7
+unknown
+AWE
+Black Graduate Engineering and Science Students
+University of Chicago
+Physics
+1983
+unknown
+unknown
+Brown University
+Robotics, Carnegie Mellon University
+Jacobs University, Bremen
+2015
+2021
+2019
+Anca Dragan received the Sloan Research Fellowship in 2018. This information can be found in [2], where it lists her awards including "Sloan Research Fellow" from 2018.
+Anca Dragan received the NSF CAREER Award in 2017.
+unknown
+Unfortunately, the provided context does not include information about the year Pieter Abbeel received his PhD. To answer this question, we would need additional details from his biography or a specific section detailing his educational background.
+UCLA
+David Patterson received his PhD in Computer Science from UCLA in 1976.
+David Patterson holds the Pardee Professor of Computer Science, Emeritus position at the University of California at Berkeley. He joined Berkeley after graduating from UCLA in 1976.
+Stuart Russell received his PhD in Computer Science from Stanford University in 1986.
+1986
+Oxford University
+Stuart Russell holds the Smith-Zadeh Chair in Engineering at UC Berkeley EECS.
+Stanford University
+1985
+Indian Institute of Technology, Kanpur
+Arthur J. Chick Professor
+CS 185
+CS 180
+EECS C191A
+CS C267
+EE C220C
+EECS 16A
+4
+EE 206A
+EE 105
+4
+EE 117
+EE 121
+EE 122
+EE 140
+EECS 251A
+EECS 227AT
+EECS 251A
+EE 227BT
+20
+3.5
+third semester
+6.0
+4
+6 semesters
+December Full-time Commitment: 5-6 years, 3-5 years
+20
+20
+Berkeley Artificial Intelligence Research
+Center for Human-Compatible Artificial Intelligence
+EECS Joint Colloquium

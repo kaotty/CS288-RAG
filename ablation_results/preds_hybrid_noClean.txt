@@ -1,0 +1,143 @@
+CS 161
+Charlene Duncan
+Syed Tahmid Mahbub
+Joseph T. Gier
+2/18/26
+Pieter Abbeel did his master's degree from KU Leuven, Belgium.
+Dan Klein received his M.S. and Ph.D. in Computer Science from Stanford University (1999-2004).
+PhD students at UC Berkeley's EECS department typically do not have to take minor credits in the same way that undergraduate students do. The provided context does not specify a credit requirement for PhD students to obtain a minor. Instead, it describes requirements for undergraduate minors and outside minors. For PhD students interested in pursuing an outside
+4
+Scheme
+Department of Electrical Engineering and Computer Sciences
+The course number for the graduate-level machine learning course at Berkeley EECS is CS 289A. This can be inferred from the course description provided in [2], which states "CS 289A. Introduction to Machine Learning" as a graduate-level course.
+Electrical Engineering and Computer Science and the Department of Statistics
+CS 61B
+4
+Belgium
+unknown
+The course number for the Berkeley computer architecture course at the undergraduate level is EECS 152. This course is also listed as COMPSCI 152. You can find more information about this course on the provided page for Course: CS 152 | EECS at UC Berkeley.
+developing AI systems that are provably beneficial to humans
+The course number for the Berkeley discrete mathematics course is CS 70 (or COMPSCI 70, as it is also offered).
+CS261
+Stewart Russell
+The course number for the undergraduate algorithms course at Berkeley, based on the provided context, is CS170. This course is listed under the "1xy" category for upper-division courses and is described as "Efficient Algorithms and Intractable Problems."
+EE 122
+The course number for the database systems course at Berkeley is CS 186.
+The course numbers for the computer graphics courses at Berkeley include:
+
+- ARCH 122: Principles of Computer-Aided Architectural Design
+- ARCH 129: Advanced Computer-Aided Rendering & Animation
+- ARCH 222: Principles of Computer-Aided Architectural Design (advanced)
+- ARCH
+CS164
+The course numbers for the computer vision courses at UC Berkeley mentioned in the context are:
+
+1. EECS C106A
+2. EECS C106B
+3. CS 280A
+4. CS C281A
+5. CS 180 (Also
+B-
+EECS 283A
+EECS 106A
+Krste Asanović
+CS 188
+130
+CS 250
+unknown
+EE 240A
+Artificial Intelligence (AI) Control, Intelligent Systems, and Robotics (CIR) Signal Processing (SP)
+EECS 126
+EE 240A
+Lotfi Zadeh
+CS 189
+Berkeley EECS Annual Research Symposium
+1921
+CS C176
+CS 260
+Jelani Nelson
+Ana Claudia Arias
+Jelani Nelson
+30
+
+grads-cs@berkeley.edu
+grads-ee@berkeley.edu
+40
+Based on the information provided, there are 6 ACM A.M. Turing Award winners who are Berkeley EECS faculty members.
+71
+5
+Berkeley EECS faculty includes 2 MacArthur Fellows. This information can be found in the first context provided, which lists "2 MacArthur Fellows" as one of the recognitions received by the EECS faculty members.
+Based on the information provided in the context, as of 2024, the EECS faculty at UC Berkeley includes 45 Sloan Research Fellows. This number comes from the Honors Archives page where it states: "Of the 306 Sloan Research Fellowships awarded to UC Berkeley faculty since
+#1
+37
+According to the information provided in the context, there are 14 National Academy of Sciences Members among the EECS faculty at UC Berkeley.
+Based on the information provided in the contexts, Berkeley EECS faculty have been elected as AAAS Fellows a total of 21 times. Specifically:
+
+- [3] mentions that Sayeef Salahuddin, among six other UC Berkeley professors, was elected as a lifetime fellow of the AAAS in 2
+Berkeley has over 70 EECS-affiliated centers and labs.
+Based on the information provided in the context, there are two Berkeley EECS faculty members who have won the Distinguished Teaching Award:
+
+1. Dan Garcia, who won the 2025 UC Berkeley Distinguished Teaching Award.
+2. Joshua Hug, who won the 2023 UC Berkeley Distinguished
+3.0
+12%
+3.7
+unknown
+AWE
+The student organization at Berkeley EECS that focuses on Black engineering students is Black Graduate Engineering and Science Students (BGESS). BGESS is dedicated to providing academic and social support systems for historically underrepresented students in STEM fields at UC Berkeley, with a mission that includes recruitment, retention, and professional development of Black graduate students,
+University of Chicago
+Scott Shenker received his PhD in Physics from the University of Chicago in 1983.
+Scott Shenker received his PhD in 1983 from the University of Chicago in Physics.
+The provided context does not explicitly state that Scott Shenker was elected to the National Academy of Sciences. Instead, it mentions that Scott Shenker was elected to the American Academy of Arts and Sciences (AAAS). The correct information based on the given context is that Scott Shenker was elected to the American Academy of Arts and
+Based on the information provided in the pages, Scott Shenker was not elected to the National Academy of Engineering. Instead, he was elected to the American Academy of Arts and Sciences. The correct year for Scott Shenker's election is April 22, 2016, as mentioned in [1] and
+Scott Shenker did his undergraduate degree from Brown University, where he received his Sc.B. in Physics in 1978.
+Carnegie Mellon University
+Jacobs University, Bremen
+2015
+Anca Dragan received the IEEE RAS Early Career Award in 2021.
+Anca Dragan received the NSF Presidential Early Career Award for Scientists & Engineers (PECASE) in 2018, according to the context provided. However, the exact year mentioned in the context is 2020. It seems there might be a discrepancy, but based on the information given, the
+Anca Dragan received the Sloan Research Fellowship in 2018.
+2017
+The provided context does not explicitly mention where Pieter Abbeel received his PhD. To accurately answer this question, we would need additional information about his educational background that is not included in the given pages.
+The provided context does not include information about the year Pieter Abbeel received his PhD. To answer this question accurately, we would need additional details about Pieter Abbeel's academic history that are not present in the given pages.
+UCLA
+1976
+Pardee Professor of Computer Science, Emeritus
+Stanford
+Stuart Russell received his Ph.D. in computer science from Stanford in 1986.
+Oxford University
+Smith-Zadeh Chair in Engineering
+Jitendra Malik received his PhD degree in Computer Science from Stanford University in 1985.
+1985
+Jitendra Malik did his undergraduate degree at the Indian Institute of Technology, Kanpur, obtaining a B.Tech in Electrical Engineering in 1980.
+Arthur J. Chick Professor
+CS 185
+CS 180
+EECS C191A
+CS 194-15
+EE C220C
+The course number for the signals and systems course at Berkeley is EE C206A, Introduction to Robotics. However, based on the context provided, it seems EE C206A is not a pure signals and systems course but rather a course that covers topics related to robotics which include signals and systems. The
+4
+EECS C106A
+EE 105
+4
+EE 117
+EE 121
+EE 122
+EE 140
+EECS 251A
+The course number for the optimization models course at Berkeley EECS is EECS 227AT.
+EECS 251A
+EE 227BT
+20
+Berkeley EECS PhD students must have a cumulative GPA of 3.5 in courses taken at Berkeley while in graduate standing to be eligible for the preliminary exam. Graded units of 299 and 298 are not included in this computation.
+third semester
+The minimum score needed to pass the Berkeley EECS PhD preliminary exam is 6.0 out of 10.0.
+4
+6
+The application deadline for Berkeley EECS graduate research programs is December 16th, 2024 at 8:59 pm PST for the Fall 2025 Admission.
+20
+20
+Berkeley Artificial Intelligence Research
+CHAI stands for the Center for Human-Compatible Artificial Intelligence at Berkeley EECS.
+The name of the weekly seminar at Berkeley EECS where faculty invite outside speakers is the EECS Colloquium. This seminar is dedicated to hosting presentations at the intersection of Electrical Engineering and Computer Science, offering a mix of short talks by faculty and internationally distinguished speakers.

@@ -1,0 +1,127 @@
+CS 161
+Charlene Duncan
+Syed Tahmid Mahbub
+Joseph T. Gier
+2/18/26
+KU Leuven
+Dan Klein received his M.S
+PhD students at UC Berkeley's EECS department typically do not have to take minor credits in the same way that undergraduate students do
+4
+Scheme
+Department of Electrical Engineering and Computer Sciences
+CS 289A
+Electrical Engineering and Computer Science and the Department of Statistics
+CS 61B
+4
+Belgium
+unknown
+EECS 152
+provably beneficial to humans
+course number for the Berkeley discrete mathematics course is CS 70
+CS 261
+Stewart Russell
+CS 170
+EE 122
+CS 186
+course numbers for the computer graphics courses at Berkeley include:  - ARCH 122: Principles of Computer-Aided Architectural Design - ARCH 129: Advanced Computer-Aided Rendering & Animation - ARCH 222: Principles of Computer-Aided Architectural Design - ARCH
+CS 164
+course numbers for the computer vision courses at UC Berkeley mentioned in the context are:  1
+B-
+EECS 283A
+EECS 106A
+Krste Asanović
+CS 188
+130
+CS 250
+unknown
+EE 240A
+Artificial Intelligence Control, Intelligent Systems, and Robotics Signal Processing
+EECS 126
+EE 240A
+Lotfi Zadeh
+CS 189
+Berkeley EECS Annual Research Symposium
+1921
+CS C 176
+CS 260
+Jelani Nelson
+Ana Claudia Arias
+Jelani Nelson
+30
+
+grads-cs@berkeley.edu
+grads-ee@berkeley.edu
+40
+there are 6 ACM A.M
+71
+5
+Berkeley EECS faculty includes 2 MacArthur Fellows
+Based on the information provided in the context, as of 2024, the EECS faculty at UC Berkeley includes 45 Sloan Research Fellows
+#1
+37
+According to the information provided in the context, there are 14 National Academy of Sciences Members among the EECS faculty at UC Berkeley
+Based on the information provided in the contexts, Berkeley EECS faculty have been elected as AAAS Fellows a total of 21 times
+Berkeley has over 70 EECS-affiliated centers and labs
+Based on the information provided in the context, there are two Berkeley EECS faculty members who have won the Distinguished Teaching Award:  1
+3.0
+12%
+3.7
+unknown
+AWE
+Black Graduate Engineering and Science Students
+University of Chicago
+1983
+University of Chicago
+elected to the National Academy of Sciences
+not elected to the National Academy of Engineering
+Brown University
+Carnegie Mellon University
+Jacobs University, Bremen
+2015
+2021
+2018
+2018
+2017
+provided context does not explicitly mention where Pieter Abbeel received his PhD
+provided context does not include information about the year Pieter Abbeel received his PhD
+UCLA
+1976
+Pardee Professor of Computer Science, Emeritus
+Stanford
+1986
+Oxford University
+Smith-Zadeh Chair in Engineering
+1985
+1985
+Indian Institute of Technology
+Arthur J. Chick Professor
+CS 185
+CS 180
+EECS C 191A
+CS 194-15
+EE C 220C
+EE C 206A, Introduction to Robotics
+4
+EECS C 106A
+EE 105
+4
+EE 117
+EE 121
+EE 122
+EE 140
+EECS 251A
+EECS 227AT
+EECS 251A
+EE 227BT
+20
+Berkeley EECS PhD students must have a cumulative GPA of 3.5 in courses taken at Berkeley while in graduate standing to be eligible for the preliminary exam
+third
+6.0 out of 10.0
+4
+6
+application deadline for Berkeley EECS graduate research programs is December 16th, 2024 at 8:59 pm PST for the Fall 2025 Admission
+20
+20
+Berkeley Artificial Intelligence Research
+Center for Human-Compatible Artificial Intelligence at Berkeley EECS
+EECS Colloquium

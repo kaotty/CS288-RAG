@@ -1,0 +1,127 @@
+CS 161
+CS student advisor is listed as "Carissa Caloud" with the contact email "grads-cs@berkeley.edu."
+EECS graduate student awarded the 2025 Paul & Daisy Soros Fellowship for New Americans is Syed Tahmid Mahbub.
+Based on the information provided, Lee Julian Purnell was the earliest-born professor at UC Berkeley EECS among the individuals mentioned. He was born in 1896, whereas Joseph T. Gier, who is noted as the University of California’s first tenured Black professor, was born in 19
+2/18/26
+Pieter Abbeel received his BS/MS in Electrical Engineering from KU Leuven. The information is not specific to a master's degree from a particular university, but rather mentions that he obtained both his bachelor's and master's degrees from KU Leuven.
+unknown
+unknown
+CS 61A is 4 units.
+Primarily, Python is the programming language used in CS 61A at UC Berkeley. This can be inferred from the information provided in [1], which recommends taking Data C8 or CS 10 for students with no prior programming experience, stating that "Data C8 will give you lots of programming experience in
+Electrical Engineering and Computer Sciences
+272
+unknown
+unknown
+unknown
+unknown
+unknown
+15x
+developing AI systems that are provably beneficial to humans
+CS 70
+CS162
+Stuart J. Russell
+17x
+206A
+unknown
+unknown
+CS164
+Based on the information provided in the context, there is no explicit course number mentioned for the computer vision course at Berkeley. However, the computer vision topics are discussed in relation to EECS C106B, which is described as a sequel to EECS/BIOE/MEC106A/EE
+For the EECS PhD program at Berkeley, the minimum grade required to pass a technical course is a "B-" or better. Additionally, a minimum cumulative GPA of 3.5 is required for technical coursework to graduate.
+course number for the natural language processing course at Berkeley is CS 288.
+unknown
+David Patterson
+provided context does not specify the course number for the undergraduate AI course at Berkeley. The context mentions an optimization of an introductory machine learning course for the AI age, but it does not provide the specific course number. Machine learning is often an AI-related course, but without more specific information, it's not possible to determine
+Based on the provided context, the course numbers for the signal processing courses at Berkeley are not explicitly mentioned. The context only describes courses related to ham radio and machine learning but does not provide information about specific course numbers for signal processing courses. To find the exact course number, you would need to refer to the official UC Berkeley
+course number for the VLSI design course at Berkeley is CS 250. VLSI Systems Design.
+information provided does not explicitly state the year Michael Jordan joined UC Berkeley as a faculty member. However, it mentions that Michael Jordan is the Pehong Chen Distinguished Professor in the Department of Electrical Engineering and Computer Science and the Department of Statistics at the University of California, Berkeley. It also notes that he received his
+EE 240A
+Computer Vision
+CS 70
+EE 140
+Berkeley professor Lotfi Zadeh developed the concept of fuzzy logic. He conceived this new mathematical concept in 1964 while at the EECS department at UC Berkeley.
+unknown
+Berkeley Annual Research Symposium
+1921
+CS 176
+unknown
+chair of the EECS department at UC Berkeley is Jelani Nelson. He is mentioned as part of the leadership team on the [2] page as "EECS Department Chair."
+EE Division Chair at Berkeley EECS is Jan Rabaey. He holds the Donald O. Pederson Distinguished Professorship and has had a significant impact on the department through his academic and professional career.
+Jelani Nelson
+10
+20
+CS PhD students should send their Ph.D. Student Review to the email address 367 Soda Hall, as indicated in the context. However, for specific guidance or to confirm the exact email address to use, they should contact the Staff Grad Advisor, as mentioned in the text.
+grads-ee@berkeley.edu
+40
+Based on the information provided, the Department of Electrical Engineering and Computer Sciences at UC Berkeley has 6 ACM A.M. Turing Award winners among its faculty.
+According to the information provided in the context, the Berkeley EECS faculty has 71 IEEE Fellows and 1 IEEE Medal of Honor recipient.
+2
+23
+45
+#1
+25
+14
+21
+over 70
+15
+unknown
+12%
+unknown
+unknown
+AWE
+Black Graduate Engineering and Science Students
+University of Chicago
+Physics
+unknown
+unknown
+Based on the information provided, Scott Shenker was elected to the American Academy of Arts and Sciences in April 2016, not the National Academy of Engineering. There is no mention of Scott Shenker being elected to the National Academy of Engineering in the given contexts.
+Brown University
+Carnegie Mellon University
+Anca Dragan did her undergraduate studies at Jacobs University in Bremen, Germany, as mentioned in context [3].
+Anca Dragan received her PhD in the Robotics Institute at Carnegie Mellon University on planning intent-expressive robot motion. However, the specific year is not mentioned in the provided context. To determine the exact year she received her PhD, additional information would be needed.
+2021
+Anca Dragan received the NSF Presidential Early Career Award for Scientists & Engineers in 2020.
+2018
+2017
+provided context does not explicitly mention where Pieter Abbeel received his PhD. To accurately answer this question, we would need additional information about Pieter Abbeel's educational background. However, based on his biography and the fact that he is currently a professor at UC Berkeley, it is likely that he received his
+provided context does not contain information about the year Pieter Abbeel received his PhD. To answer this question accurately, we would need additional details about Pieter Abbeel's academic history that are not included in the given excerpts.
+UCLA
+unknown
+Based on the information provided, David A. Patterson is a professor at the EECS department at UC Berkeley. However, the specific professorship title is not mentioned in the given context. He has received several awards and recognitions from the institution, including the UC Berkeley Distinguished Teaching
+Stanford
+1986
+Stuart Russell did his undergraduate degree with first-class honours in physics from Oxford University in 1982.
+Smith-Zadeh Chair in Engineering
+Stanford University
+Jitendra Malik received his PhD degree in Computer Science from Stanford University in 1985.
+unknown
+Jitendra Malik holds the Arthur J. Chick Professorship in the Department of Electrical Engineering and Computer Science at the University of California, Berkeley. He also has appointments in vision science, cognitive science, and Bioengineering.
+CS 185
+unknown
+C191B
+CS 194-15
+EE C220C
+EECS 16A
+4
+EECS 206A
+EE 105
+4
+EE 117
+EE 122
+EE 122
+EE 140
+EECS 251A
+EECS 227AT
+EECS 251A
+EE C227BT
+20
+3.5
+third semester
+6.0
+4
+6
+December
+20
+unknown
+full name of the BAIR lab at Berkeley is Berkeley Artificial Intelligence Research.
+Center for Human-Compatible Artificial Intelligence
+name of the weekly seminar at Berkeley EECS where faculty invite outside speakers is the EECS Joint Colloquium.

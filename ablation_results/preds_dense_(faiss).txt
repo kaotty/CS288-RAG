@@ -1,0 +1,127 @@
+course number for the undergrad-level class that covers computer security topics such as cryptography, operating system security, network security, and software security is **CS 161**.
+Gina Garcia
+EECS graduate student awarded the 2025 Paul & Daisy Soros Fellowship for New Americans is Syed Tahmid Mahbub.
+Based on the information provided, the earliest-born professor at UC Berkeley EECS is Joseph T. Gier, who was a pioneer as the first Black tenured faculty member in the UC system. Joseph T. Gier was born in 1896, which makes him the earliest-born professor mentioned in the context
+2/18/26
+provided context does not specify which university Pieter Abbeel did his master's degree from. It focuses mainly on his current positions, research interests, awards, and companies he has founded. To accurately answer this question, we would need additional information about his educational background that is not included in the given snippets.
+Stanford University
+For PhD students at UC Berkeley in Electrical Engineering & Computer Sciences, the number of minor credits required for an outside minor is typically 6 semester units. According to the provided context, the outside minor is fulfilled when the student meets the criteria of a minimum of 6 semester units, takes the courses for a
+4
+unknown
+Department of Electrical Engineering and Computer Sciences
+course number for the graduate-level machine learning course at Berkeley EECS is CS 289A.
+Artificial Intelligence
+name of the introductory CS course at Berkeley that teaches data structures is CS 61B.
+4
+unknown
+1903
+CS 152
+Stuart Russell's primary research area is Artificial Intelligence, with a specific focus on developing AI systems that are provably beneficial to humans. His research covers a wide range of topics including machine learning, real-time decision-making, probabilistic reasoning, and more. He is also concerned with the philosophical foundations of AI,
+CS 70
+CS162
+unknown
+unknown
+122
+CS 186
+CS 284A
+CS 164
+CS 280A
+B-
+EECS 283A
+EECS 206A
+David Patterson
+CS 188
+unknown
+CS 250
+unknown
+EE 240B
+Computer vision
+EE 126
+EE 240
+Lotfi Zadeh
+CS 289A
+Berkeley EECS Annual Research Symposium
+1921
+CS 176
+CS 260B
+Claire Tomlin
+Clark T.-C. Nguyen
+unknown
+30
+20
+grads-cs@berkeley.edu
+grads-ee@berkeley.edu
+According to the information provided in the context, the UC Berkeley EECS faculty have received 40 ACM Fellows. This is mentioned in the "By the Numbers - EECS at Berkeley" page under the Faculty section.
+9
+According to the information provided on the [2] page, the Berkeley EECS faculty has 71 IEEE Fellows.
+5
+Based on the information provided in the context, the Berkeley EECS faculty includes 2 MacArthur Fellows.
+44
+According to the provided context, Berkeley EECS's Computer Science Graduate Program was ranked #1 in the U.S. News & World Report rankings for both 2023 and 2024. Specifically:  - In [2] "Berkeley EECS graduate programs lead US News Rankings - EECS at
+According to the information provided, 32 National Academy of Engineering members are Berkeley EECS faculty.
+According to the information provided in the context, Berkeley EECS faculty have 14 members of the National Academy of Sciences.
+As of 2023, according to the information provided, six UC Berkeley professors have been elected as Fellows of the American Association for the Advancement of Science. Additionally, EECS alumnus Kevin Kornegay, who received his M.S. and Ph.D. in 1
+Berkeley has over 70 EECS-affiliated centers and labs.
+13
+3.0
+12%
+Based on the information provided in the context, the average GPA of admitted MEng program students at Berkeley is greater than 100. However, the context does not provide a specific average GPA for MEng students. It only mentions that the average TOEFL score for admitted students is greater than 100
+Graduate Diversity Officers at Berkeley EECS are Professors Jessica Boles and Armando Fox.
+Association of Women EE & CS
+BESSA
+University of Chicago
+Physics
+1983
+unknown
+2012
+Brown University
+Carnegie Mellon University
+Jacobs University, Bremen
+2015
+2021
+2019
+2018
+2017
+Stanford University
+unknown
+UCLA
+1976
+Pardee Professor of Computer Science, Emeritus
+Stanford University
+1986
+Oxford University
+Smith-Zadeh Chair in Engineering
+Stanford University
+1985
+unknown
+Arthur J. Chick Professor
+CS 294-112
+CS 180
+CS C191
+CS C267
+EE C128
+EECS 16A
+4
+EE 206A
+EE 105
+EE 105 at UC Berkeley is a 4-unit course.
+course number for the electromagnetic fields and waves course at Berkeley is EE 117.
+EE 121
+EE 122
+EE 140
+course number for the digital integrated circuits course at Berkeley is EE 240, specifically including EE 240A, EE 240B, and EE 240C. However, if you are a graduate student, the course you might be interested in isEE 2
+course number for the optimization models course at Berkeley EECS is EECS 227AT.
+course number for the digital design and integrated circuits course at Berkeley is EECS 251A. This course is described as "An introduction to digital circuit and system design" and provides a top-down view of the principles, components, and methodologies for large scale digital system design.
+EE 227BT
+required number of upper-division units for the CS major at Berkeley is 20 units. This is stated directly in the context provided: "Students need to complete: 20 Upper Division Units*".
+Berkeley EECS PhD students must have a cumulative GPA of 3.5 in courses taken at Berkeley while in graduate standing to be eligible for the preliminary exam. Graded units of 299 and 298 are not included in this computation.
+third semester
+6.0
+4
+6
+December
+20
+20
+Berkeley Artificial Intelligence Research Lab
+Center for Human Compatible Artificial Intelligence
+Spring 2019 Colloquium
