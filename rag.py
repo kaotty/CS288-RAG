@@ -12,7 +12,7 @@ CORPUS_PATH = Path('data/eecs_corpus.json')
 INDEX_DIR = Path('index')
 TOP_K = 10       # candidates from retrieval
 CONTEXT_K = 5    # top chunks passed to the llm
-MODEL = 'qwen/qwen-2.5-7b-instruct'
+MODEL = 'meta-llama/llama-3.1-8b-instruct'
 
 _SYSTEM_PROMPT = (
     'You are an assistant answering factoid questions about UC Berkeley EECS. '
