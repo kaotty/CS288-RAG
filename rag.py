@@ -11,7 +11,7 @@ from retrieval.hybrid import HybridRetriever
 CORPUS_PATH = Path('data/eecs_corpus.json')
 INDEX_DIR = Path('index')
 TOP_K = 15       # candidates from retrieval
-CONTEXT_K = 7    # top chunks passed to the llm
+CONTEXT_K = 10   # top chunks passed to the llm
 MODEL = 'meta-llama/llama-3.1-8b-instruct'
 
 _SYSTEM_PROMPT = (
@@ -128,6 +128,14 @@ def _clean(text: str) -> str:
     # single number word -> digit (e.g. "Four" -> "4")
     if text.lower() in _WORD_TO_NUM:
         text = _WORD_TO_NUM[text.lower()]
+    # "Graded units of X" / "units of X" -> X (course number extraction)
+    m_units = re.match(r'^(?:graded\s+)?units\s+of\s+(.+)', text, re.IGNORECASE)
+    if m_units:
+        text = m_units.group(1).strip()
+    # "A, B, and C" list -> take first item (for single-answer questions)
+    m_list = re.match(r'^([^,]+),\s+[A-Z].+\band\b', text)
+    if m_list and text.count(',') >= 2:
+        text = m_list.group(1).strip()
     # fix missing space in course codes: "CS162" -> "CS 162", "EE120" -> "EE 120"
     text = re.sub(r'\b([A-Z]{1,5})(\d)', r'\1 \2', text)
     # "N ACRONYM ..." (e.g. "6 ACM A.M. Turing Awards") -> "N"
@@ -174,6 +182,11 @@ class RAGModel:
                     timeout=25,
                 )
                 answer = _clean(answer)
+                # "how long ago" question: if answer is a year, compute elapsed years
+                if re.search(r'\bhow long ago\b', question, re.IGNORECASE):
+                    m_yr = re.fullmatch(r'\d{4}', answer.strip())
+                    if m_yr:
+                        answer = str(2026 - int(answer.strip()))
             except Exception:
                 answer = ''
             answers.append(answer)
