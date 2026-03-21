@@ -85,24 +85,3 @@ Evaluate against the local validation set:
 python evaluate_rag_model.py data/validation_qa.jsonl /tmp/val_preds.txt
 python evaluation/metrics.py data/validation_qa.jsonl /tmp/val_preds.txt
 ```
-
-
-## Current Validation Score
-
-Evaluated on 127 annotated questions (`data/validation_qa.jsonl`):
-
-| Metric | Score |
-|--------|-------|
-| Exact Match | 0.591 |
-| Token F1 | 0.669 |
-
-System: hybrid BM25+FAISS retrieval (top-10 candidates, top-5 to LLM), `qwen/qwen-2.5-7b-instruct` generator.
-
-
-## To-Do on Mar 13
-
-- [ ] Checkpoint 4: run ablations (sparse-only, dense-only, hybrid) and write report
-- [ ] Improve retrieval for stale/conflicting data (e.g., EECS chair: corpus has both Jelani Nelson and Claire Tomlin)
-- [ ] Reduce peak RAM (currently ~4.3 GB, autograder limit is 4 GB)
-- [ ] Explore reranking (cross-encoder) to improve top-5 passage quality
-- [ ] Expand corpus: course catalog pages, EECS news, seminar schedules

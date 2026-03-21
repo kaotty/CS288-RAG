@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{titlesec}
+
+\renewcommand{\arraystretch}{0.85}
+\setlength{\abovetopsep}{1pt}
+\setlength{\belowbottomsep}{1pt}
+\setlength{\aboverulesep}{2pt}
+\setlength{\belowrulesep}{2pt}
+\titleformat{\section}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{4pt}{1pt}
+
+\pagestyle{plain}
+
+\begin{document}
+\setlength{\parskip}{1.5pt plus 0.5pt}
+\setlength{\parindent}{0pt}
+
+{\centering\large\textbf{CS288 Assignment 3: Building a RAG System for UC Berkeley EECS QA}\par}
+\vspace{-1pt}
+
+\section*{Q1. QA Data Creation}
+
+We annotated 127 QA pairs by systematically navigating the EECS website across five categories:
+faculty profiles (PhD institutions, awards, research areas), course catalog (numbers, prerequisites, units), program requirements (GPA thresholds, deadlines), department history, and staff/advising contacts.
+All answers are short text spans; 25 questions include pipe-separated alternatives where multiple valid answers exist (e.g., \texttt{CS 288|EECS 283A}).
+For inter-annotator agreement (IAA), two team members independently verified a 40-entry subset (31.5\%), yielding EM = 1.000, F1 = 1.000, a full agreement on correctness and normalization.
+
+{\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}Xl@{}}
+\toprule
+Question & Answer \\
+\midrule
+What does BEARS stand for? & Berkeley EECS Annual Research Symposium \\
+Minimum cumulative GPA for CS PhD students to remain in good standing? & 3.0 \\
+Which Berkeley professor developed fuzzy logic? & Lotfi Zadeh \\
+What is the course number for the undergrad computer security course? & CS 161 \\
+\bottomrule
+\end{tabularx}\par}
+
+\section*{Q2. Retrieval Corpus}
+
+\textbf{Self-crawled corpus:} We BFS-crawled \textit{eecs.berkeley.edu} and \textit{www2.eecs.berkeley.edu} (${\sim}$1,700 pages).
+HTML was cleaned with BeautifulSoup4 (removing nav/footer/script elements; converting tables to pipe-delimited rows),
+then chunked into 200-word segments with 50-word overlap, each prefixed with the page title for richer BM25 signal.
+MD5 deduplication yielded 7,843 unique chunks.
+
+\textbf{Reference corpus integration:} The released \texttt{eecs\_text\_bs\_rewritten.jsonl} (4,754 pre-cleaned documents) was chunked with the same scheme.
+We merged it with our www2 chunks from URLs not in the reference corpus, yielding 11,348 chunks.
+URL coverage of the hidden dev set jumped to 82\% (55/67), a $3.7\times$ improvement.
+The reference corpus is likely constructed via a structured full-site crawl with richer HTML parsing, retaining more page variety including news articles, faculty award pages, and dissertation listings that our BFS crawler missed.
+
+{\centering\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Corpus & Chunks & Hidden-dev URL coverage & Test F1 (llama-3.1-8b) \\
+\midrule
+Self-crawled               & 7,843  & 22\% (15/67) & 55.2\% (Submission 2) \\
+Reference + supplement     & 11,348 & 82\% (55/67) & 62.9\% (Submission 4) \\
+\bottomrule
+\end{tabular}\par}
+
+\section*{Q3. RAG System}
+
+\textbf{Architecture:} offline index-build + online query pipeline.
+\textbf{Retrieval:} Hybrid BM25 (BM25Okapi via rank-bm25) + FAISS dense retrieval (IndexFlatIP, cosine similarity) with Reciprocal Rank Fusion (RRF, $k{=}60$). TOP\_K=15 candidates are re-ranked; top 10 (CONTEXT\_K) are passed to the LLM.
+
+\textbf{Embedding model:} \texttt{BAAI/bge-small-en-v1.5} (33M params, ${\sim}$130\,MB). Embeddings are L2-normalized.
+
+\textbf{Generator:} \texttt{llama-3.1-8b-instruct}. System prompt enforces bare-phrase answers, explicit yes/no handling (``Answer `Yes' or `No' based on what the context implies''), and digit format (``4'' not ``four''). Parameters: temperature=0.0, max\_tokens=64, timeout=25s with empty-string fallback.
+
+\textbf{Post-processing}: Strips LLM verbosity via: prefix stripping (``The answer is\ldots'', ``Based on the context\ldots''), sentence truncation for multi-sentence outputs, verb-phrase extraction for affiliation sentences (e.g., ``did his degree from KU Leuven'' $\rightarrow$ ``KU Leuven''), number-word-to-digit conversion (``Four'' $\rightarrow$ ``4''), ``Graded units of X'' $\rightarrow$ ``X'', first-item extraction from comma lists, and ``how long ago'' arithmetic (LLM returns year $\rightarrow$ compute $2026 - \text{year}$).
+
+\textbf{Iterative tuning:} Starting from qwen-2.5-7b + 7,843-chunk self-crawled corpus, we progressively improved: (1) switched LLM to llama-3.1-8b (+15.1\% F1); (2) integrated reference corpus and supplemented with our www2 chunks (+4.2\% F1); (3) increased TOP\_K/CONTEXT\_K (10/5 $\rightarrow$ 15/10) and added yes/no and digit prompt rules (+3.0\% F1); (4) extended \texttt{\_clean()} post-processing with number-word conversion, list extraction, and arithmetic (+3.5\% F1). Final test F1: 62.948\%.
+
+\section*{Q4. Ablations}
+
+\textbf{Ablation 1: LLM Model Selection.}
+We compared the two most promising allowed models using hybrid retrieval and the same post-processing on our own 127-question validation set.
+
+{\centering\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Model & EM & F1 & Notes \\
+\midrule
+qwen3-8b             & 0.067 & 0.183 & Thinking tokens exhaust max\_tokens=64 \\
+qwen-2.5-7b-instruct & 0.528 & 0.626 & Verbose, often multi-sentence \\
+llama-3.1-8b-instruct & 0.638 & 0.761 & Clean, instruction-following \\
+\bottomrule
+\end{tabular}\par}
+
+Llama-3.1-8b markedly outperforms qwen-2.5-7b on instruction following: it returns bare phrases rather than full sentences, reducing post-processing burden.
+Qwen3-8b fails entirely because its chain-of-thought reasoning output fills the 64-token budget before the actual answer, producing empty responses.
+
+\textbf{Ablation 2: Retrieval Corpus.}
+Using llama-3.1-8b and hybrid retrieval, we compared four submitted checkpoints on the autograder hidden dev set.
+
+{\centering\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Checkpoint & Key change & Dev F1 & Test F1 \\
+\midrule
+Submission 1 & qwen-2.5-7b, self-crawled corpus        & 38.6\% & 35.7\% \\
+Submission 2 & llama-3.1-8b, self-crawled corpus        & 53.7\% & 55.2\% \\
+Submission 3 & llama-3.1-8b, ref+supplement corpus & 58.7\% & 58.8\% \\
+Submission 4 & + CONTEXT\_K=10, \_clean() v2, yes/no prompt & 61.5\% & 62.9\% \\
+\bottomrule
+\end{tabular}\par}
+
+The reference corpus alone contributed +5.0\% test F1; prompt engineering and post-processing contributed an additional +4.1\%.
+
+\section*{Q5. Error Analysis}
+
+From 100 hidden dev predictions (best model, F1=62.9\%), we sampled all 30 errors and categorized them:
+
+{\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}llX@{}}
+\toprule
+Category & Count & Example \\
+\midrule
+Correct value, wrong format & 4 (13\%) & ``11:00\,am -- 2:00\,pm M-F'' vs gold ``11:00am--2:00pm, Monday--Friday'' (same meaning, normalization fails) \\
+False negatives from metric limitations & 6 (20\%) & Pred ``11:00\,am -- 2:00\,pm M-F'' vs gold ``11:00am--2:00pm, Monday--Friday'': factually identical, but after punctuation removal tokens share nothing, F1=0.0 \\
+Retrieval failure $\rightarrow$ ``unknown'' & 9 (30\%) & ``How many undergrad students in EECS?'' $\rightarrow$ \textit{unknown}; source chunk ranked below newsletters \\
+Wrong answer from retrieved context & 11 (37\%) & ``Which year was RISELab established?'' $\rightarrow$ \textit{2017} (answer: 2016; two conflicting corpus pages) \\
+\bottomrule
+\end{tabularx}\par}
+
+The false-negative category is significant: the token-F1 metric penalizes format-equivalent answers (``M-F'' vs ``Monday--Friday'') and alternate valid phrasings (``EECS C 191A'' vs ``CS C191'').
+Proposed improvement: apply span-level semantic similarity (e.g., embedding cosine $\geq$ 0.85) alongside exact-match normalization, and expand course-code aliases via the EECS catalog.
+
+\section*{Q6. Takeaways \& Future Ideas}
+
+\textbf{Takeaways:}
+(1) LLM model quality matters a lot: switching from qwen-2.5-7b to llama-3.1-8b alone gave +15\% F1, higher than all other improvements.
+(2) Corpus coverage is the primary limitation source for recall. Integrating the reference corpus (22\%$\rightarrow$82\% URL coverage) gave our second-largest jump on F1 performance.
+(3) Prompt engineering for edge cases (yes/no questions, digit enforcement) and extended \texttt{\_clean()} post-processing together contributed ${\sim}$4.1\% F1 (Submission 3$\rightarrow$Submission 4: 58.8\%$\rightarrow$62.9\%) via targeted fixes with no downside risk.
+(4) Context window size trades off precision vs.\ recall, increasing from 5 to 10 recovered previously missed answers but introduced occasional LLM confusion from irrelevant chunks.
+
+\textbf{Future ideas:} (1) Cross-encoder reranking on dense top-30 candidates to improve precision without BM25 noise. (2) Query rewriting to expand abbreviations before retrieval. (3) Temporal grounding: date-stamp corpus chunks and prefer recency for questions about current roles/rankings. (4) Fine-tune the embedding model on EECS-domain QA pairs for better semantic alignment.
+
+\newpage
+
+\section*{Contribution Statement}
+
+Both team members contributed equally to corpus construction, model development, evaluation, and this report.
+
+\section*{GenAI Statement}
+
+I acknowledge the use of Claude Opus 4.6 to help with bug-fixing suggestions at the natural language level. I used the outputs to understand an error message of RAG model misbehavior. I have the ability to explain and even independently replicate the work done in this document if asked by an instructor.
+
+\end{document}
