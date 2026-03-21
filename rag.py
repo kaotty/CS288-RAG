@@ -10,18 +10,20 @@ from retrieval.hybrid import HybridRetriever
 
 CORPUS_PATH = Path('data/eecs_corpus.json')
 INDEX_DIR = Path('index')
-TOP_K = 10       # candidates from retrieval
-CONTEXT_K = 5    # top chunks passed to the llm
+TOP_K = 15       # candidates from retrieval
+CONTEXT_K = 7    # top chunks passed to the llm
 MODEL = 'meta-llama/llama-3.1-8b-instruct'
 
 _SYSTEM_PROMPT = (
     'You are an assistant answering factoid questions about UC Berkeley EECS. '
     'Answer using ONLY information in the provided context. '
     'Your ENTIRE response must be ONLY the answer — nothing else. '
-    'Correct response examples: "CS 162", "4", "John Wawrzynek", "Stanford University", "12%", "1968", "EE 120". '
+    'Correct response examples: "CS 162", "4", "John Wawrzynek", "Stanford University", "12%", "1968", "EE 120", "Yes", "No". '
     'Always include spaces in course codes (e.g. "CS 162" not "CS162"). '
+    'For yes/no questions, answer "Yes" or "No" based on what the context implies. '
+    'Use digits for numbers (e.g. "4" not "four", "2" not "two"). '
     'NEVER write a sentence. NEVER explain. NEVER include the question. '
-    'If the answer is not in the context, respond with exactly: unknown'
+    'If the answer cannot be determined from the context, respond with exactly: unknown'
 )
 
 _STRIP_PREFIXES = (
@@ -39,6 +41,21 @@ _STRIP_PREFIXES = (
 )
 
 _IS_PATTERN = re.compile(r'\b(?:is|was|are|were)\s+(.{1,80})$', re.IGNORECASE)
+
+_WORD_TO_NUM = {
+    'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4',
+    'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9',
+    'ten': '10', 'eleven': '11', 'twelve': '12', 'thirteen': '13',
+    'fourteen': '14', 'fifteen': '15', 'sixteen': '16', 'seventeen': '17',
+    'eighteen': '18', 'nineteen': '19', 'twenty': '20', 'thirty': '30',
+    'forty': '40', 'fifty': '50', 'sixty': '60', 'seventy': '70',
+    'eighty': '80', 'ninety': '90', 'hundred': '100',
+}
+_MONTH_TO_NUM = {
+    'january': '1', 'february': '2', 'march': '3', 'april': '4',
+    'may': '5', 'june': '6', 'july': '7', 'august': '8',
+    'september': '9', 'october': '10', 'november': '11', 'december': '12',
+}
 # "received/did/earned X from INSTITUTION" – avoid matching "at Berkeley"
 _FROM_VERB = re.compile(
     r'\b(?:received|earned|did|got|completed|obtained|studied|trained|holds?|worked|graduated)\b'
@@ -108,6 +125,9 @@ def _clean(text: str) -> str:
     text = re.sub(r'\s*\([^)]+\)', '', text).strip()
     # strip scale qualifiers: "3.0 on a 4.0 scale" -> "3.0"
     text = re.sub(r'\s+on\s+a\s+[\d.]+\s+(?:point\s+)?scale', '', text, flags=re.IGNORECASE).strip()
+    # single number word -> digit (e.g. "Four" -> "4")
+    if text.lower() in _WORD_TO_NUM:
+        text = _WORD_TO_NUM[text.lower()]
     # fix missing space in course codes: "CS162" -> "CS 162", "EE120" -> "EE 120"
     text = re.sub(r'\b([A-Z]{1,5})(\d)', r'\1 \2', text)
     # "N ACRONYM ..." (e.g. "6 ACM A.M. Turing Awards") -> "N"
